@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Fixed
 - Census API requires an API key; read it from `CENSUS_API_KEY` or an `api_key=` argument and raise a clear error when it is missing or invalid [#138](https://github.com/IN-CORE/pyincore-data/issues/138)
+- Require brotli-python 1.2.1 or newer in conda environments to fix CVE-2026-111497 (Broccoli2Shell) [#147](https://github.com/IN-CORE/pyincore-data/issues/147)
 
 ## [1.0.0] - 2025-07-21
 
